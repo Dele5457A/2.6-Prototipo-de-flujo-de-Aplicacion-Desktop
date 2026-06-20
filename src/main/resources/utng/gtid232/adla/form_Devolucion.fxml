@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="utng.gtid232.adla.pantalla">
+   <children>
+      <Label layoutX="190.0" layoutY="26.0" text="Registrar Devolución" textFill="#0754fa">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+      
+      <Label layoutX="69.0" layoutY="112.0" text="Nombre de la Persona :">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtNombreP" layoutX="226.0" layoutY="110.0" prefHeight="26.0" prefWidth="230.0" />
+      
+      <Label layoutX="107.0" layoutY="162.0" text="Tipo de Material :">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtTipoM" layoutX="225.0" layoutY="159.0" prefHeight="26.0" prefWidth="230.0" />
+      
+      <Label layoutX="120.0" layoutY="219.0" text="Dia a Entregar :">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="txtDiaE" layoutX="225.0" layoutY="216.0" prefHeight="26.0" prefWidth="230.0" />
+      
+      <Button fx:id="btnGuardar" layoutX="213.0" layoutY="295.0" mnemonicParsing="false" onAction="#registrarDevolucion" text="Guardar datos Devolucion" />
+      <Button fx:id="btnVolverdos" layoutX="59.0" layoutY="295.0" mnemonicParsing="false" onAction="#volverMenu" text="Volver al Menu" />
+      <Button fx:id="btnverhistorial1" layoutX="427.0" layoutY="295.0" mnemonicParsing="false" onAction="#verHistorial" text="VER HISTORIAL" />
+   </children>
+</AnchorPane>

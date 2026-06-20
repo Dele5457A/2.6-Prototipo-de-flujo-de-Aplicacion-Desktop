@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.SepiaTone?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="utng.gtid232.adla.pantalla">
+
+   <children>
+      <Pane layoutX="125.0" layoutY="17.0" prefHeight="366.0" prefWidth="351.0" style="-fx-background-color: #0D003B;">
+         <children>
+            <Label layoutX="92.0" layoutY="14.0"
+ text="Registro">
+               <font>
+                  <Font name="System Bold" size="45.0"/>
+               </font>
+            </Label>
+            <TextField layoutX="116.0" layoutY="80.0"/>
+            <TextField layoutX="116.0" layoutY="113.0"/>
+            <TextField layoutX="116.0" layoutY="148.0"/>
+            <TextField layoutX="116.0" layoutY="182.0"/>
+            <TextField layoutX="116.0" layoutY="216.0"/>
+            <Label layoutX="38.0" layoutY="82.0" text="Nombre:"/>
+            <Label layoutX="31.0" layoutY="115.0" text="Apellidos:"/>
+            <Label layoutX="38.0" layoutY="150.0" text="Correo:"/>
+            <Label layoutX="38.0" layoutY="184.0" text="Usuario:"/>
+            <Label layoutX="19.0" layoutY="218.0" text="Contraseña:"/>
+            <Button layoutX="48.0" layoutY="295.0" text="Registrar"/>
+            <Button layoutX="207.0" layoutY="295.0" text="Volver" onAction="#volverLogin"/>
+         </children>
+      </Pane>
+   </children>
+   <effect>
+      <SepiaTone/>
+   </effect>
+</AnchorPane>
